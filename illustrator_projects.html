@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Adobe Illustrator vector design and logo projects by Aadil Elmarakbi.">
+    <title>Illustrator Projects | Aadil Elmarakbi</title>
+    <link rel="icon" type="image/jpg" href="image/LOGOO PORTFOLIO.jpg">
+    <link rel="stylesheet" href="index.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+
+<body>
+    <!-- Navbar Section -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="logo">
+                <img class="image-logo" src="image/LOGOO PORTFOLIO.jpg" alt="Aadil Elmarakbi Logo" width="50px">
+                <span>AADIL</span>
+            </div>
+            <div class="list">
+                <ul>
+                    <li><a href="index.html" data-en="Home" data-fr="Accueil">Home</a></li>
+                    <li><a href="index.html#Projects" data-en="Projects" data-fr="Projets">Projects</a></li>
+                    <li><a href="https://wa.me/212650024266" target="_blank" class="whatsapp-link"><i
+                                class="fab fa-whatsapp"></i> <span data-en="Contact"
+                                data-fr="Contact">Contact</span></a></li>
+                </ul>
+                <div class="lang-switcher">
+                    <button onclick="setLanguage('fr')" class="lang-btn" id="lang-fr">🇫🇷 FR</button>
+                    <button onclick="setLanguage('en')" class="lang-btn" id="lang-en">🇺🇸 EN</button>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <section class="section reel-section">
+        <div class="container">
+            <h2 class="section-title" data-en="Illustrator Portfolio" data-fr="Portfolio Illustrator">Illustrator
+                Portfolio</h2>
+
+            <div class="projects-grid">
+                <div class="video-wrapper"><img src="MY edit ullestra/ELMARAKBI LOGO.png" alt="Logo Design"
+                        loading="lazy"></div>
+                <div class="video-wrapper"><img src="MY edit ullestra/Business_Card_Mockup_1.jpg"
+                        alt="Business Card Mockup" loading="lazy"></div>
+                <div class="video-wrapper"><img src="MY edit ullestra/cart busnis machay.jpg" alt="Business Card"
+                        loading="lazy"></div>
+                <div class="video-wrapper"><img src="MY edit ullestra/dada card.jpg" alt="Dada Card" loading="lazy">
+                </div>
+                <div class="video-wrapper"><img src="MY edit ullestra/Free_Logo_Mockup_1.jpg" alt="Free Logo Mockup"
+                        loading="lazy"></div>
+                <div class="video-wrapper"><img src="MY edit ullestra/hajar dis.png" alt="Hajar Design" loading="lazy">
+                </div>
+                <div class="video-wrapper"><img src="MY edit ullestra/jrh.jpg" alt="JRH Design" loading="lazy"></div>
+                <div class="video-wrapper"><img src="MY edit ullestra/logo hajar.jpg" alt="Hajar Logo" loading="lazy">
+                </div>
+                <div class="video-wrapper"><img src="MY edit ullestra/MARRA.jpg" alt="Marra Design" loading="lazy">
+                </div>
+                <div class="video-wrapper"><img src="MY edit ullestra/mokopo sls.jpg" alt="Mockup SLS" loading="lazy">
+                </div>
+                <div class="video-wrapper"><img src="MY edit ullestra/REPLACE THIS SCREEN11112111811.jpg mahal.jpg"
+                        alt="Screen Mockup" loading="lazy"></div>
+                <div class="video-wrapper"><img src="MY edit ullestra/Untitled-1.ai logo.png senjab - Copy.png"
+                        alt="Senjab Logo" loading="lazy"></div>
+                <div class="video-wrapper"><img src="MY edit ullestra/sohannnn - Copy.jpg" alt="Sohane Menu Design"
+                        loading="lazy"></div>
+                <div class="video-wrapper"><img src="MY edit ullestra/slsslls.png 3moraba3 insta - Copy.png"
+                        alt="Instagram Design" loading="lazy"></div>
+                <div class="video-wrapper"><img src="MY edit ullestra/sls slso-1111 - Copy.png" alt="SLS Design"
+                        loading="lazy"></div>
+                <div class="video-wrapper"><img src="MY edit ullestra/slsslls.png 2 morabaa3 - Copy.png"
+                        alt="Vector Artwork" loading="lazy"></div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="footer-content">
+            <div class="footer-logo">ELMARAKBINO</div>
+            <div class="footer-socials">
+                <a href="https://www.facebook.com/share/1F4S1NDaRc/?mibextid=wwXIfr" target="_blank"><i
+                        class="fab fa-facebook-f"></i></a>
+                <a href="#"><i class="fab fa-x-twitter"></i></a>
+                <a href="#"><i class="fab fa-linkedin-in"></i></a>
+                <a href="https://www.instagram.com/adil_el_marakbi?igsh=MWhxNWhuN3AxY3Aybw%3D%3D&utm_source=qr"
+                    target="_blank"><i class="fab fa-instagram"></i></a>
+            </div>
+            <p class="copyright" data-en="&copy; 2026 Aadil Elmarakbi. All rights reserved."
+                data-fr="&copy; 2026 Aadil Elmarakbi. Tous droits réservés.">&copy; 2026 Aadil Elmarakbi. All rights
+                reserved.</p>
+        </div>
+    </footer>
+
+    <script>
+        function setLanguage(lang) {
+            document.querySelectorAll('[data-en]').forEach(el => {
+                const text = el.getAttribute(`data-${lang}`);
+                if (text) el.innerHTML = text;
+            });
+            document.querySelectorAll('.lang-btn').forEach(btn => btn.classList.remove('active'));
+            document.getElementById(`lang-${lang}`).classList.add('active');
+            localStorage.setItem('preferredLanguage', lang);
+            document.documentElement.lang = lang;
+        }
+        window.addEventListener('DOMContentLoaded', () => {
+            const savedLang = localStorage.getItem('preferredLanguage') || 'fr';
+            setLanguage(savedLang);
+        });
+    </script>
+</body>
+
+</html>
